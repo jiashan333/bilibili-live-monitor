@@ -1,0 +1,41 @@
+# 复制本文件为 config/config.yaml，并填入你自己的凭据
+asr:
+  api_key: YOUR_ALIYUN_ASR_ACCESS_KEY_ID
+  batch_size: 5
+  language: zh-CN,en-US
+  provider: aliyun
+  secret_key: YOUR_ALIYUN_ASR_ACCESS_KEY_SECRET
+bilibili:
+  api_url: https://api.bilibili.com/x/polymer/web-dynamic/v1/feed/all
+  # 登录 B 站后的 Cookie（SESSDATA / bili_jct / DedeUserID），用于动态与空间接口
+  bili_jct: YOUR_BILI_JCT
+  cookie: YOUR_BILI_SESSDATA_COOKIE
+  live_api: https://api.live.bilibili.com/xlive/web-room/v1/index/getInfoByRoom
+  request_delay: 2
+  user_api: https://api.bilibili.com/x/space/acc/info
+  user_dynamics: https://api.bilibili.com/x/polymer/web-dynamic/v1/feed/space
+database:
+  path: ./data/db/bilibili_monitor.db
+live:
+  audio_format: m4a
+  auto_record: true
+  max_duration: 7200
+  sample_rate: 44100
+logging:
+  backup_count: 5
+  file: ./logs/app.log
+  level: INFO
+  max_bytes: 10485760
+monitoring:
+  check_interval: 300
+  upmasters:
+  - mid: 946974
+    name: 示例UP主
+storage:
+  dynamics_dir: ./data/dynamics
+  logs_dir: ./logs
+  recordings_dir: ./data/recordings
+threads:
+  asr_processor: 1
+  dynamic_monitor: 1
+  live_monitor: 2

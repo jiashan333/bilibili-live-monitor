@@ -1,0 +1,34 @@
+# 凭据与隐私（绝不入库）
+cookie.txt
+config/
+*.yaml.bak
+*.log
+_checked_emails.txt
+_cmd*.txt
+.live_monitor.lock
+
+# 数据与媒体产物
+data/
+logs/
+recordings/
+tmp/
+test_output/
+tmp_transcribe/
+test_fmp4_segments/
+
+# 模型与缓存
+modelscope_cache/
+fireredasr/
+.cache/
+__pycache__/
+*.pyc
+
+# 二进制与备份
+ffmpeg.7z
+ffmpeg.zip
+*.bak_*
+_archive/
+
+# 本机运维脚本（含机器专属路径）
+*.bat
+*.vbs
